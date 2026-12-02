@@ -10,10 +10,6 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Inter',system-ui,sans-serif;background:var(--hu);color:var(--ti);font-size:14px;line-height:1.6}
 a{color:var(--az2);text-decoration:none}a:hover{text-decoration:underline}
-.camp-banner{display:flex;align-items:center;justify-content:center;gap:.5rem .7rem;flex-wrap:wrap;background:linear-gradient(90deg,#1B4F9B,#0052C2);color:#fff;padding:.5rem 1rem;text-align:center;border-bottom:3px solid var(--do);font-size:.82rem;font-weight:600;line-height:1.35;cursor:pointer}
-.camp-banner:hover{text-decoration:none;filter:brightness(1.1)}
-.camp-banner .cb-tag{background:var(--do);color:var(--ti);font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.7rem;padding:.2rem .65rem;border-radius:20px;white-space:nowrap}
-.camp-banner .cb-go{background:#fff;color:var(--az);font-weight:700;font-size:.74rem;padding:.2rem .75rem;border-radius:20px;white-space:nowrap}
 #editorial{scroll-margin-top:56px}
 .slide img.foto-hoy{object-position:center 52%}
 @media(max-width:860px){.slide img.foto-hoy{object-position:center 68%}}
@@ -95,11 +91,6 @@ footer a{color:rgba(255,255,255,.7)}
 </head>
 <body>
 
-<a class="camp-banner" href="#editorial" onclick="document.getElementById('editorial').scrollIntoView({behavior:'smooth'});return false;">
-  <span class="cb-tag">🗳️ Elecciones Generales · 29-N</span>
-  <span>Necesitamos tu esfuerzo: ¡moviliza tu voto y el de los tuyos!</span>
-  <span class="cb-go">Lee nuestro Editorial ›</span>
-</a>
 
 <header>
   <div class="hdr">
@@ -202,17 +193,26 @@ footer a{color:rgba(255,255,255,.7)}
     <div class="prensa-box" id="prensa">
       <p class="box-title">Resumen de Prensa</p>
 
-      <p class="subtit">📅 Domingo 29 noviembre · Comunidad de Madrid</p>
+      <p class="subtit">📅 Miércoles 2 diciembre · Comunidad de Madrid</p>
       <div class="noticias-lista">
-        <div class="ncard"><div class="nmeta"><span class="nsrc">Vozpópuli</span><span class="nfecha">29 nov</span></div><h3><a href="https://www.vozpopuli.com/espana/madrid/ayuso-moviliza-al-pp-de-madrid-por-feijoo-con-un-record-de-apoderados-supera-a-las-municipales-de-2023.html" target="_blank" rel="noopener">Ayuso moviliza al PP de Madrid por Feijóo con un récord de apoderados: supera a las municipales de 2023</a></h3></div>
-        <div class="ncard"><div class="nmeta"><span class="nsrc">El Periódico de España</span><span class="nfecha">28 nov</span></div><h3><a href="https://www.epe.es/es/madrid/20261128/son-colegios-votaran-ayuso-almeida-136969156" target="_blank" rel="noopener">Estos son los colegios donde votarán Ayuso, Almeida, Mónica García y los líderes de Madrid este domingo</a></h3></div>
-        <div class="ncard"><div class="nmeta"><span class="nsrc">El Periódico de España</span><span class="nfecha">29 nov</span></div><h3><a href="https://www.epe.es/es/madrid/20261129/ifema-cerebro-elecciones-espana-centro-datos-29n-136916441" target="_blank" rel="noopener">Ifema, el cerebro de las elecciones en España: el centro de datos del 29N que ha desplazado a 300 caballos</a></h3></div>
-        <div class="ncard"><div class="nmeta"><span class="nsrc">El Periódico de España</span><span class="nfecha">28 nov</span></div><h3><a href="https://www.epe.es/es/madrid/20261128/residentes-madrid-empadronados-electores-deslocalizados-elecciones-29n-voto-correo-mesa-electoral-136928550" target="_blank" rel="noopener">Residentes en Madrid no empadronados, una vuelta a casa con las urnas como destino: de viajar porque "me fio más en persona" a hacerlo "porque me ha tocado mesa"</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">El Debate</span><span class="nfecha">02 dic</span></div><h3><a href="https://www.eldebate.com/espana/madrid/20261202/ayuso-esboza-decreto-reforzara-autoridad-profesor-aula-creara-catalogo-faltas_487336.html" target="_blank" rel="noopener">Ayuso esboza el decreto que reforzará la autoridad del profesor en el aula y creará un catálogo de faltas</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">Libertad Digital</span><span class="nfecha">02 dic</span></div><h3><a href="https://www.libertaddigital.com/madrid/2026-12-02/menos-burocracia-y-mas-autoridad-para-los-profesores-ayuso-impulsa-su-decreto-de-convivencia-en-plena-huelga-educativa-7500391/" target="_blank" rel="noopener">Menos burocracia y más autoridad para los profesores: Ayuso impulsa su decreto de convivencia en plena huelga educativa</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">Ok Diario</span><span class="nfecha">02 dic</span></div><h3><a href="https://okdiario.com/madrid/ayuso-refuerza-autoridad-profesores-plena-huelga-podran-expulsar-antes-alumnos-21319914" target="_blank" rel="noopener">Ayuso refuerza la autoridad de los profesores en plena huelga: podrán expulsar antes a los alumnos</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">Europa Press</span><span class="nfecha">02 dic</span></div><h3><a href="https://www.europapress.es/madrid/noticia-gobierno-ayuso-prepara-nuevo-decreto-convivencia-aulas-reforzar-autoridad-docentes-20261202062954.html" target="_blank" rel="noopener">El Gobierno de Ayuso prepara su nuevo decreto de convivencia en las aulas para reforzar la autoridad de los docentes</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">Vozpópuli</span><span class="nfecha">02 dic</span></div><h3><a href="https://www.vozpopuli.com/espana/madrid/el-pp-contiene-a-vox-en-madrid-que-ve-brotes-verdes-en-los-barrios-del-sur-para-pelearle-la-absoluta-a-ayuso.html" target="_blank" rel="noopener">El PP contiene a Vox en Madrid, que ve 'brotes verdes' en los barrios del sur para pelearle la absoluta a Ayuso</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">El Español</span><span class="nfecha">02 dic</span></div><h3><a href="https://www.elespanol.com/madrid/comunidad/20261202/csi-ayuso-centro-m2-seguridad-emergencias-espacios-simulador-tiro-virtual/1003744479060_0.html" target="_blank" rel="noopener">El CSI de Ayuso: el centro de 6.000 m2 de seguridad y emergencias con espacios como un simulador de tiro virtual</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">El Confidencial</span><span class="nfecha">02 dic</span></div><h3><a href="https://www.elconfidencial.com/espana/madrid/2026-12-02/historia-canal-isabel-ii-bra_4476406/" target="_blank" rel="noopener">La obra faraónica que salvó a Madrid de la sed</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">Ok Diario</span><span class="nfecha">02 dic</span></div><h3><a href="https://okdiario.com/okgreen/asi-llego-agua-potable-madrid-canal-isabel-ii-cumple-175-anos-documental-3d-21319365" target="_blank" rel="noopener">Así llegó el agua potable a Madrid: Canal de Isabel II cumple 175 años con un documental en 3D</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">El Confidencial</span><span class="nfecha">02 dic</span></div><h3><a href="https://www.elconfidencial.com/espana/2026-12-02/la-caida-de-sanchez-agita-el-psoe-m-y-amenaza-ya-las-candidaturas-de-oscar-lopez-y-reyes-maroto_4476518/" target="_blank" rel="noopener">La caída de Sánchez agita el PSOE-M y amenaza ya las candidaturas de Óscar López y Reyes Maroto en mayo</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">El Debate</span><span class="nfecha">02 dic</span></div><h3><a href="https://www.eldebate.com/espana/madrid/20261202/pp-vox-abren-paso-unico-municipio-madrid-siempre-gobernado-psoe_487362.html" target="_blank" rel="noopener">PP y Vox se abren paso en el único municipio de Madrid en el que siempre ha gobernado el PSOE</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">ABC</span><span class="nfecha">01 dic</span></div><h3><a href="https://www.abc.es/espana/madrid/giro-derecha-getafe-capital-socialista-sur-votado-20261201185227-nt.html" target="_blank" rel="noopener">El giro a la derecha de Getafe, la capital socialista del sur: «Muchos han votado como castigo, por probar»</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">El Periódico de España</span><span class="nfecha">01 dic</span></div><h3><a href="https://www.epe.es/es/madrid/20261201/pequenos-pueblos-madrid-desafian-espana-vaciada-publacion-crece-rapido-media-nacional-137058061" target="_blank" rel="noopener">Los pequeños pueblos de Madrid desafían a la España vaciada: su población crece 14 veces más rápido que la media nacional</a></h3></div>
       </div>
-      <p class="subtit">📅 Domingo 29 noviembre · Ayuntamiento de Madrid</p>
+      <p class="subtit">📅 Miércoles 2 diciembre · Ayuntamiento de Madrid</p>
       <div class="noticias-lista">
-        <div class="ncard"><div class="nmeta"><span class="nsrc">El Debate</span><span class="nfecha">29 nov</span></div><h3><a href="https://www.eldebate.com/espana/madrid/20261129/10044-m2-obras-asi-avanzan-trabajos-plaza-madrid-incluira-gran-cruz-45-metros-alto_484324.html" target="_blank" rel="noopener">10.044 m2 en obras: así avanzan los trabajos de una plaza de Madrid que incluirá una gran cruz de 4,5 metros de alto</a></h3></div>
-        <div class="ncard"><div class="nmeta"><span class="nsrc">El Confidencial</span><span class="nfecha">28 nov</span></div><h3><a href="https://www.elconfidencial.com/espana/madrid/2026-11-28/ayuntamiento-madrid-adaptar-colegios-electorales_4474799/" target="_blank" rel="noopener">El Ayuntamiento de Madrid trabaja para adaptar los colegios electorales y garantiza que se podrá votar en todos ellos</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">El Debate</span><span class="nfecha">02 dic</span></div><h3><a href="https://www.eldebate.com/espana/madrid/20261202/reto-marca-almeida-29n-cara-reeleccion-2027-recado-izquierda_487285.html" target="_blank" rel="noopener">El reto que se marca Almeida tras el 29-N de cara a su reelección en 2027 y su recado para la izquierda</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">El Español</span><span class="nfecha">02 dic</span></div><h3><a href="https://www.elespanol.com/madrid/capital/20261202/almeida-proyecta-grandes-barrios-sur-madrid-llegada-feijoo-construira-viviendas/1003744471170_0.html" target="_blank" rel="noopener">Almeida ya proyecta otros dos grandes barrios en el sur de Madrid con la llegada de Feijóo: construirá 10.700 viviendas</a></h3></div>
+        <div class="ncard"><div class="nmeta"><span class="nsrc">El Periódico de España</span><span class="nfecha">01 dic</span></div><h3><a href="https://www.epe.es/es/madrid/20261201/madrid-suma-nuevas-distinciones-guia-michelin-2027-sociedad-gastronomika-eneko-atxa-emi-137073071" target="_blank" rel="noopener">Madrid suma dos nuevas distinciones en la Guía Michelin 2027 con La Sociedad Gastronomika y el restaurante Emi</a></h3></div>
       </div>
       <div style="background:#fff;border-radius:8px;box-shadow:0 1px 6px rgba(0,40,120,.10);padding:.7rem .8rem;border-left:4px solid #C0021A" id="cercedilla">
       <p style="font-size:.57rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#C0021A;margin-bottom:.12rem">📍 Noticias de Cercedilla</p>
@@ -224,13 +224,13 @@ footer a{color:rgba(255,255,255,.7)}
 
     <!-- EDITORIAL -->
     <div class="ed-box" id="editorial">
-      <p class="box-lbl">Posición de la agrupación · campaña electoral 29-N</p>
+      <p class="box-lbl">Posición de la agrupación · tras el 29-N</p>
       <p class="box-title">Editorial</p>
-      <p class="ed-p">Estamos en campaña. El próximo <strong style="color:#fff">29 de noviembre</strong> estamos llamados a las urnas en unas elecciones generales decisivas, y desde la agrupación local del PP de Cercedilla pedimos a todos —afiliados, simpatizantes y vecinos— el esfuerzo y la cooperación que este momento exige.</p>
-      <p class="ed-p" style="margin-top:.5rem">Nuestro objetivo es claro: que <strong style="color:#fff">Alberto Núñez Feijóo sea el próximo presidente del Gobierno</strong> y que España pueda pasar página del sanchismo. Para lograrlo hace falta que cada uno ponga de su parte: repartir información, acompañarnos en la calle, hablar con familiares y amigos y, sobre todo, conseguir que nadie se quede sin votar.</p>
-      <p class="ed-p" style="margin-top:.5rem"><strong style="color:var(--do)">PP: Pensando en Positivo.</strong> Frente al intento de Sánchez de meter miedo, respondemos con confianza, con propuestas y con ilusión. Queremos una España que mire al futuro con optimismo, no con temor.</p>
-      <p class="ed-p" style="margin-top:.5rem">Seguimos en la calle los domingos y en las redes: síguenos en <strong style="color:#fff">Facebook</strong> e <strong style="color:#fff">Instagram</strong> y, si tienes una duda, una idea o una propuesta, usa nuestro <strong style="color:#fff">Buzón de Sugerencias</strong>: te leeremos y te responderemos. ¡Contamos contigo!</p>
-      <p class="ed-firma">— Secretaría local del PP de Cercedilla · octubre 2026</p>
+      <p class="ed-p"><strong style="color:#fff">El cambio que esperábamos se ha producido.</strong> El pasado 29 de noviembre los españoles dieron su confianza al PP y a Alberto Núñez Feijóo, que ganó las elecciones generales y está en condiciones de formar Gobierno. España puede, por fin, pasar página y abrir una nueva etapa.</p>
+      <p class="ed-p" style="margin-top:.5rem">Gracias a todos los que habéis hecho posible este resultado: afiliados, simpatizantes y vecinos que os habéis movilizado, que habéis hablado con vuestros allegados y que habéis acudido a votar. Vuestro esfuerzo ha contado.</p>
+      <p class="ed-p" style="margin-top:.5rem">Nuestro agradecimiento más especial es para los miembros del <strong style="color:#fff">PP de Cercedilla</strong>, que han realizado un esfuerzo notable: pegando carteles, buzoneando, acudiendo a los mítines y, el día de las elecciones, trabajando como interventores y apoderados en las mesas electorales. Sin esa labor, discreta pero imprescindible, nada de esto habría sido posible.</p>
+      <p class="ed-p" style="margin-top:.5rem">Ahora toca estar a la altura de la confianza recibida. Seguiremos en la calle, escuchando a nuestros vecinos. Síguenos en <strong style="color:#fff">Facebook</strong> e <strong style="color:#fff">Instagram</strong> y usa nuestro <strong style="color:#fff">Buzón de Sugerencias</strong>. ¡Gracias, y a seguir trabajando por Cercedilla!</p>
+      <p class="ed-firma">— Secretaría local del PP de Cercedilla · diciembre 2026</p>
     </div>
 
   </div>
